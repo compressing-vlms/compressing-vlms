@@ -1,0 +1,240 @@
+id,group,why,title
+2410.08119,quantization,core,Q-VLM: Post-training Quantization for Large Vision-Language Models
+2412.19509,quantization,core,MBQ: Modality-Balanced Quantization for Large Vision-Language Models
+2502.00425,quantization,core,MQuant: Unleashing the Inference Potential of Multimodal Large Language Models via Full Static Quantization
+2508.03351,quantization,core,SalQ-VLM: Fine-Grained Saliency-Guided Quantization for Vision-Language Models
+2509.18763,quantization,core,Bi-VLM: Pushing Ultra-Low Precision Post-Training Quantization Boundaries in Vision-Language Models
+2509.21173,quantization,core,Less Precise Can Be More Reliable: A Systematic Evaluation of Quantization's Impact on VLMs Beyond Accuracy
+2509.23729,quantization,core,LUQ: Layerwise Ultra-Low Bit Quantization for Multimodal Large Language Models
+2510.04547,quantization,core,Activation Quantization of Vision Encoders Needs Prefixing Registers
+2511.08914,quantization,core,SPEED-Q: Staged Processing with Enhanced Distillation towards Efficient Low-bit On-device VLM Quantization
+2601.15287,quantization,core,Towards Understanding Best Practices for Quantization of Vision-Language Models
+2602.01037,quantization,core,VEQ: Modality-Adaptive Quantization for MoE Vision-Language Models
+2602.07899,quantization,core,Rethinking Practical and Efficient Quantization Calibration for Vision-Language Models
+2602.13289,quantization,core,Evaluating the Impact of Post-Training Quantization on Reliable VQA with Multimodal LLMs
+2602.24059,quantization,core,Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization
+2603.04800,quantization,core,MASQuant: Modality-Aware Smoothing Quantization for Multimodal Large Language Models
+2603.17809,quantization,core,Fine-Grained Post-Training Quantization for Large Vision Language Models with Quantization-Aware Integrated Gradients
+2605.19929,quantization,core,Breaking Modality Heterogeneity in Low-Bit Quantization for Large Vision-Language Models
+2606.17118,quantization,core,MODE: Modality-Decomposed Expert-Level Mixed-Precision Quantization for MoE Multimodal LLMs
+2607.01876,quantization,core,SAB-LVLM: Significance-Aware Binarization for Large Vision-Language Models
+2607.08029,quantization,core,Rethinking Small VLM Quantization: From Component-Wise Analysis to Hardware-Aware Edge Deployment
+2607.21076,quantization,core,C-PTQ: Fisher-weighted Channel-wise Sensitivity for Post-training Quantization of MLLMs
+2608.26581,quantization,core,Activation Outliers Matter: Robust Recovery for Quantized Multimodal LLMs
+2609.06922,quantization,core,BEFORE THE FLIP: Measuring Hidden Score Shifts In Quantized Vision Language Models Before The Answer Changes for Visual Question Answering
+2609.25492,quantization,core,RGSQ: Riemannian Geometry-Sensitive Quantization for Large Vision-Language Models
+2609.29999,quantization,core,GHOST-Q: Towards Studying Grounding Hallucinations Overlooked Under Same-score TradeOffs in Quantized VLMS
+2609.34765,quantization,core,Beyond Reconstruction Loss in Post-Training Quantization: Balanced Fitting for Large Vision-Language Models
+2609.34884,quantization,core,SubRot: Signed Gradient Subspace Calibration for VLM Rotation Quantization
+2611.32096,quantization,core,Rethinking Post-Training Quantization for Large Vision-Language Models
+2410.20265,quantization,core,You Never Know: Quantization Induces Inconsistent Biases in Vision-Language Foundation Models
+2408.03735,quantization,core,Advancing Multimodal Large Language Models with Quantization-Aware Scale Learning for Efficient Adaptation
+2607.24440,quantization,core,Bigger or Cheaper? Scale and Quantization Effects on Uncertainty Signals in Vision-Language Models Under Image Degradation
+2609.19683,quantization,core,MiX: Micro-Inverted-Scaling for End-to-End Low-Bit Vision-Language Model Acceleration
+2609.16689,quantization,core,Efficient Quantization-Aware Distillation with Cross-Modal Alignment for Edge Vision-Language Models
+2510.16292,low-rank,core,QSVD: Efficient Low-rank Approximation for Unified Query-Key-Value Weight Compression in Low-Precision Vision-Language Models
+2604.02570,low-rank,core,WSVD: Weighted Low-Rank Approximation for Fast and Efficient Execution of Low-Precision Vision-Language Models
+2606.00573,low-rank,core,LSVD: Loss-Aware Low-Rank Approximation for Efficient Low-Precision Vision-Language Models
+2602.00135,low-rank,core,LLaVA-FA: Learning Fourier Approximation for Compressing Large Multimodal Models
+2502.01403,low-rank,core,AdaSVD: Adaptive Singular Value Decomposition for Large Language Models
+2510.05544,low-rank,core,Activation-Informed Pareto-Guided Low-Rank Compression for Efficient LLM/VLM
+2503.05936,low-rank,core,CASP: Compression of Large Multimodal Models Based on Attention Sparsity
+2611.15569,low-rank,core,TraceKV: Policy-Preserving Low-Rank KV Cache Compression for Reasoning Vision-Language Models
+2310.10700,low-rank,core,PELA: Learning Parameter-Efficient Models with Low-Rank Approximation
+2610.10552,low-rank,core,"Freeze the Decoder, Heal the Encoder: Parameter-Efficient Adaptation for SVD-Based KV-Cache Compression"
+2310.02998,pruning,core,ECoFLaP: Efficient Coarse-to-Fine Layer-Wise Pruning for Vision-Language Models
+2404.05621,pruning,core,MULTIFLOW: Shifting Towards Task-Agnostic Vision-Language Pruning
+2404.02424,pruning,core,Rethinking Pruning for Vision-Language Models: Strategies for Effective Sparsity and Performance Restoration
+2403.07839,pruning,core,MoPE-CLIP: Structured Pruning for Efficient Vision-Language Models with Module-wise Pruning Error Metric
+2301.13741,pruning,core,
+2503.15369,pruning,core,EfficientLLaVA:Generalizable Auto-Pruning for Large Vision-language Models
+2504.09897,pruning,core,TAMP: Token-Adaptive Layerwise Pruning in Multimodal Large Language Models
+2506.12826,pruning,core,LOP: Learning Optimal Pruning for Efficient On-Demand MLLMs Scaling
+2507.20749,pruning,core,Investigating Structural Pruning and Recovery Techniques for Compressing Multimodal Large Language Models: An Empirical Study
+2507.23362,pruning,core,Short-LVLM: Compressing and Accelerating Large Vision-Language Models by Pruning Redundant Layers
+2511.19518,pruning,core,Towards Efficient VLMs: Information-Theoretic Driven Compression via Adaptive Structural Pruning
+2511.19676,pruning,core,INTERLACE: Interleaved Layer Pruning and Efficient Adaptation in Large Vision-Language Models
+2602.00247,pruning,core,CAPA: Contribution-Aware Pruning and FFN Approximation for Efficient Large Vision-Language Models
+2603.06270,pruning,core,HiPP-Prune: Hierarchical Preference-Conditioned Structured Pruning for Vision-Language Models
+2603.16001,pruning,core,"Mostly Text, Smart Visuals: Asymmetric Text-Visual Pruning for Large Vision-Language Models"
+2604.02956,pruning,core,Collaborative Multi-Mode Pruning for Vision-Language Models
+2604.24380,pruning,core,"Structural Pruning of Large Vision Language Models: A Comprehensive Study on Pruning Dynamics, Recovery, and Data Efficiency"
+2604.16502,pruning,core,Topology-Aware Layer Pruning for Large Vision-Language Models
+2605.25842,pruning,core,MuCRASP: Multimodal Chain-of-thought Reasoning aware Structured Pruning
+2608.06901,pruning,core,Prune Once: Retraining-Free Task-Agnostic Pruning for Vision-Language Models
+2610.01434,pruning,core,MWOP: Modality-aware Width-wise Operation Pruning for Efficient MLLMs
+2612.15336,pruning,core,"Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity"
+2611.05927,pruning,core,Modality-Aware Expert Pruning for MoE-Based Multimodal Large Language Models
+2505.16104,pruning,core,Hierarchical Safety Realignment: Lightweight Restoration of Safety in Pruned Large Vision-Language Models
+2510.08464,pruning,core,Don't Run with Scissors: Pruning Breaks VLA Models but They Can Be Recovered
+2403.06764,token,core,An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models
+2403.15388,token,core,LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models
+2410.04417,token,core,SparseVLM: Visual Token Sparsification for Efficient Vision-Language Model Inference
+2410.17247,token,core,PyramidDrop: Accelerating Your Large Vision-Language Models via Pyramid Visual Redundancy Reduction
+2412.04467,token,core,
+2503.02175,token,core,DivPrune: Diversity-based Visual Token Pruning for Large Multimodal Models
+2412.13180,token,core,Feather the Throttle: Revisiting Visual Token Pruning for Vision-Language Model Acceleration
+2408.10945,token,core,HiRED: Attention-Guided Token Dropping for Efficient Inference of High-Resolution Vision-Language Models
+2502.11501,token,core,Token Pruning in Multimodal Large Language Models: Are We Solving the Right Problem?
+2506.10967,token,core,Beyond Attention or Similarity: Maximizing Conditional Diversity for Token Pruning in MLLMs
+2510.24214,token,core,SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodel LLMs
+2505.22654,token,core,VScan: Rethinking Visual Token Reduction for Efficient Large Vision-Language Models
+2504.08966,token,core,PACT: Pruning and Clustering-Based Token Reduction for Faster Visual Language Models
+2503.18278,token,core,TopV: Compatible Token Pruning with Inference Time Optimization for Fast and Low-Memory Multimodal Vision Language Model
+2405.19315,token,core,
+2405.17430,token,core,
+2406.12275,token,core,VoCo-LLaMA: Towards Vision Compression with Large Language Models
+2501.03895,token,core,LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token
+2407.02392,token,core,
+2411.03312,token,core,Inference Optimal VLMs Need Fewer Visual Tokens and More Parameters
+2501.05179,token,core,Global Compression Commander: Plug-and-Play Inference Acceleration for High-Resolution Large Vision-Language Models
+2504.00502,token,core,ShortV: Efficient Multimodal Large Language Models by Freezing Visual Tokens in Ineffective Layers
+2505.10118,token,core,Why 1 + 1 < 1 in Visual Token Pruning: Beyond Naive Integration via Multi-Objective Balanced Covering
+2505.18757,token,core,ToDRE: Effective Visual Token Pruning via Token Diversity and Task Relevance
+2601.22674,token,core,VisionTrim: Unified Vision Token Compression for Training-Free MLLM Acceleration
+2602.03060,token,core,IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning
+2602.02951,token,core,Nüwa: Mending the Spatial Integrity Torn by VLM Token Pruning
+2510.07143,token,core,Are We Using the Right Benchmark: An Evaluation Framework for Visual Token Compression Methods
+2511.02650,token,core,Can Visual Input Be Compressed? A Visual Token Compression Benchmark for Large Multimodal Models
+2610.24740,token,core,Are We Evaluating VLM Token Pruning Right? Looking Beyond Accuracy and Token Count
+2610.23974,token,core,How Much Can We Prune? Exploring the Performance Limits of Visual Token Pruning
+2604.16462,token,core,From Inheritance to Saturation: Disentangling the Evolution of Visual Redundancy for Architecture-Aware MLLM Inference Acceleration
+2612.01178,token,core,Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs
+2612.01766,token,core,Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?
+2411.17686,token,core,"Filter, Correlate, Compress: Training-Free Token Reduction for MLLM Acceleration"
+2412.06263,token,core,iLLaVA: An Image is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models
+2508.18264,token,core,MMTok: Multimodal Coverage Maximization for Efficient Inference of VLMs
+2512.08240,token,core,Hybrid Token Compression for Vision-Language Models
+2610.34545,token,core,VTC-AUDIT: An Interventional Reliability Audit for Visual-Token Compression under Paired Image Shifts
+2609.35232,token,core,Beyond Selection: Token Parameterization for Extreme Visual Token Compression
+2411.15024,token,core,DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models
+2410.17434,token,core,LongVU: Spatiotemporal Adaptive Compression for Long Video-Language Understanding
+2503.11187,token,core,FastVID: Dynamic Density Pruning for Fast Video Large Language Models
+2501.01986,token,core,FrameFusion: Combining Similarity and Importance for Video Token Reduction on Large Vision Language Models
+2510.18269,token,core,StreamingTOM: Streaming Token Compression for Efficient Video Understanding
+2602.08024,token,core,FlashVID: Efficient Video Large Language Models via Training-free Tree-based Spatiotemporal Token Merging
+2605.30010,token,core,EarlyTom: Early Token Compression Completes Fast Video Understanding
+2512.10324,token,core,EchoingPixels: Aliasing-Resistant Joint Token Reduction for Audio-Visual LLMs
+2606.24286,token,core,AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression
+2410.23317,kv-cache,core,VL-Cache: Sparsity and Modality-Aware KV Cache Compression for Vision-Language Model Inference Acceleration
+2406.18139,kv-cache,core,LOOK-M: Look-Once Optimization in KV Cache for Efficient Multimodal Long-Context Inference
+2407.18121,kv-cache,core,Efficient Inference of Vision Instruction-Following Models with Elastic Cache
+2412.03409,kv-cache,core,PrefixKV: Adaptive Prefix KV Cache is What Vision Instruction-Following Models Need for Efficient Generation
+2503.16257,kv-cache,core,Plug-and-Play 1.x-Bit KV Cache Quantization for Video Large Language Models
+2502.14882,kv-cache,core,CalibQuant: 1-Bit KV Cache Quantization for Multimodal LLMs
+2506.15745,kv-cache,core,InfiniPot-V: Memory-Constrained KV Cache Compression for Streaming Video Understanding
+2510.20707,kv-cache,core,Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models
+2606.03075,kv-cache,core,TGV-KV: Text-Grounded KV Eviction for Vision-Language Models
+2511.16786,kv-cache,core,Revisiting Multimodal KV Cache Compression: A Frequency-Domain-Guided Outlier-KV-Aware Approach
+2609.35800,kv-cache,core,HeadGuard: Selective Head Protection for Low-Bit VLM KV-Cache Quantization
+2611.07593,kv-cache,core,TACT-KV: Tri-Axis Cosine Transform for Compressing Volumetric KV Caches in Medical VLMs
+2606.14782,kv-cache,core,Last But Not Least: Boundary Attention CalibratiON for Multimodal KV Cache Compression
+2611.37419,kv-cache,core,"Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning"
+2605.16439,kv-cache,core,KVCapsule: Efficient Sequential KV Cache Compression for Vision-Language Models with Asymmetric Redundancy
+2509.00419,kv-cache,core,LightVLM: Acceleraing Large Multimodal Models with Pyramid Token Merging and KV Cache Compression
+2410.16236,distillation,core,LLaVA-KD: A Framework of Distilling Multimodal Large Language Models
+2408.15881,distillation,core,LLaVA-MoD: Making LLaVA Tiny via MoE Knowledge Distillation
+2407.19409,distillation,core,LLAVADI: What Matters For Multimodal Large Language Models Distillation
+2412.01282,distillation,core,Align-KD: Distilling Cross-Modal Alignment Knowledge for Mobile Vision-Language Model Enhancement
+2511.21106,distillation,core,EM-KD: Distilling Efficient Multimodal Large Language Model with Unbalanced Vision Tokens
+2512.22238,distillation,core,Masking Teacher and Reinforcing Student for Distilling Vision-Language Models
+2603.21426,distillation,core,Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models
+2607.02593,distillation,core,Token-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation
+2504.05299,distillation,core,
+2412.13303,distillation,core,
+2604.17320,joint,core,Towards Joint Quantization and Token Pruning of Vision-Language Models
+2604.02816,joint,core,QAPruner: Quantization-Aware Vision Token Pruning for Multimodal Large Language Models
+2609.34867,joint,core,P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration
+2508.09981,joint,core,LLMC+: Benchmarking Vision-Language Model Compression with a Plug-and-play Toolkit
+2506.00479,joint,core,EffiVLM-BENCH: A Comprehensive Benchmark for Evaluating Training-Free Acceleration in Large Vision-Language Models
+2503.04982,joint,core,LVLM-Compress-Bench: Benchmarking the Broader Impact of Large Vision-Language Model Compression
+2412.00876,joint,core,Dynamic-LLaVA: Efficient Multimodal Large Language Models via Dynamic Vision-language Context Sparsification
+2505.19235,joint,core,CoreMatching: A Co-adaptive Sparse Inference Framework with Token and Neuron Pruning for Comprehensive Acceleration of Vision-Language Models
+2503.06794,reliability,core,Does Acceleration Cause Hidden Instability in Vision Language Models? Uncovering Instance-Level Divergence Through a Large-Scale Empirical Study
+2603.25035,reliability,core,Mechanistically Interpreting Compression in Vision-Language Models
+2603.26769,reliability,core,Edge Reliability Gap in Vision-Language Models: Quantifying Failure Modes of Compressed VLMs Under Visual Corruption
+2609.35002,reliability,core,"Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models"
+2601.21531,reliability,core,On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression
+2601.12042,reliability,core,"Cutting Tokens, Creating Threats: Evaluating Token Compression-Induced Vulnerabilities in Large Vision-Language Models"
+2610.09703,reliability,core,Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs
+2607.22716,reliability,core,Visual Token Compression Enhances Robustness of MLLMs
+2506.00534,reliability,core,The Security Threat of Compressed Projectors in Large Vision-Language Models
+2604.12035,reliability,core,Confidence under Visual Token Pruning: Removed Evidence and Risk-Controlled Token Budgets for MLLMs
+2610.20136,deployment,core,Seeing at the Edge: Energy Characterization of Vision-Language Model Inference on Edge Platforms
+2607.09520,deployment,core,"Seeing is Free, Speaking is Not: Uncovering the True Energy Bottleneck in Edge VLM Inference"
+2610.40039,deployment,core,How Far Are We From On-Device VLM Inference? A Measurement Study on Edge NPUs
+2611.00036,deployment,core,From Single-Shot QA to Continuous Perception: Revisiting the Energy Composition and Optimization Boundary of Edge VLMs
+2607.23373,deployment,core,UltraViT: Latency-Optimized On-device Vision Encoder for Large Vision-Language Models
+2602.03782,action,core,QVLA: Not All Channels Are Equal in Vision-Language-Action Model's Quantization
+2506.07530,action,core,BitVLA: 1-bit Vision-Language-Action Models for Robotics Manipulation
+2602.20309,action,core,QuantVLA: Scale-Calibrated Post-Training Quantization for Vision-Language-Action Models
+2609.25376,action,core,VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models
+2611.05093,action,core,"LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models"
+2509.09090,action,core,SQAP-VLA: A Synergistic Quantization-Aware Pruning Framework for High-Performance Vision-Language-Action Models
+2603.19131,action,core,
+2403.02991,token,"published, image tokens",MADTP: Multimodal Alignment-Guided Dynamic Token Pruning for Accelerating Vision-Language Transformer
+2407.11717,token,"published, image tokens",Turbo: Informativity-Driven Acceleration Plug-In for Vision-Language Large Models
+2409.01179,token,"published, image tokens",Recoverable Compression: A Multimodal Vision Token Recovery Mechanism Guided by Text Information
+2409.10994,token,"published, image tokens",Less is More: A Simple yet Effective Token Reduction Method for Efficient Multi-modal LLMs
+2501.13652,token,"published, image tokens",LVPruning: An Effective yet Simple Language-Guided Vision Token Pruning Approach for Multi-modal Large Language Models
+2501.19036,token,"published, image tokens",RedundancyLens: Revealing and Exploiting Visual Token Processing Redundancy for Efficient Decoder-Only MLLMs
+2503.14075,token,"published, image tokens",Growing a Multi-head Twig via Distillation and Reinforcement Learning to Accelerate Large Vision-Language Models
+2503.21817,token,"published, image tokens",Skip-Vision: Efficient and Scalable Acceleration of Vision-Language Models via Adaptive Token Skipping
+2504.04653,token,"published, image tokens",LEO-MINI: An Efficient Multimodal Large Language Model using Conditional Token Reduction and Mixture of Multi-Modal Experts
+2504.16083,token,"published, image tokens",MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention
+2504.18579,token,"published, image tokens",Sparsity Forcing: Reinforcing Token Sparsity of MLLMs
+2505.21233,token,"published, image tokens",CROP: Contextual Region-Oriented Visual Token Pruning
+2505.22038,token,"published, image tokens",Balanced Token Pruning: Accelerating Vision Language Models Beyond Local Optimization
+2506.01097,token,"published, image tokens",Task-Related Token Compression in Multimodal Large Language Models from an Explainability Perspective
+2506.22283,token,"published, image tokens",Rethinking Visual Token Reduction in LVLMs Under Cross-Modal Misalignment
+2507.20842,token,"published, image tokens",METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models
+2507.21420,token,"published, image tokens",ReGATE: Learning Faster and Better with Fewer Tokens in MLLMs
+2508.00553,token,"published, image tokens",HiPrune: Hierarchical Attention for Efficient Token Pruning in Vision-Language Models
+2508.00367,token,"published, image tokens",Representation Shift: Unifying Token Compression with FlashAttention
+2508.05211,token,"published, image tokens",VFlowOpt: A Token Pruning Framework for LMMs with Visual Information Flow-Guided Optimization
+2508.06084,token,"published, image tokens",AdaptInfer: Adaptive Token Pruning for Vision-Language Model Inference via Dynamical Text Guidance
+2508.17243,token,"published, image tokens",CoViPAL: Layer-wise Contextualized Visual Token Pruning for Large Vision-Language Models
+2509.01552,token,"published, image tokens",Variation-aware Vision Token Dropping for Faster Large Vision-Language Models
+2510.16598,token,"published, image tokens",VisionSelector: End-to-End Learnable Visual Token Compression for Efficient Multimodal LLMs
+2511.15690,token,"published, image tokens",MoDES: Accelerating Mixture-of-Experts Multimodal Large Language Models via Dynamic Expert Skipping
+2512.01949,token,"published, image tokens",Script: Graph-Structured and Query-Conditioned Semantic Token Pruning for Multimodal Large Language Models
+2512.02700,token,"published, image tokens",VLM-Pruner: Buffering for Spatial Sparsity in an Efficient VLM Centrifugal Token Pruning Paradigm
+2512.06866,token,"published, image tokens","Less Is More, but Where? Dynamic Token Compression via LLM-Guided Keyframe Prior"
+2602.17196,token,"published, image tokens",EntropyPrune: Matrix Entropy Guided Visual Token Pruning for Multimodal Large Language Models
+2602.18846,token,"published, image tokens",DUET-VLM: Dual stage Unified Efficient Token reduction for VLM Training and Inference
+2602.20205,token,"published, image tokens",OTPrune: Distribution-Aligned Visual Token Pruning via Optimal Transport
+2602.19870,token,"published, image tokens",ApET: Approximation-Error Guided Token Compression for Efficient VLMs
+2602.23699,token,"published, image tokens","HiDrop: Hierarchical Vision Token Reduction in MLLMs via Late Injection, Concave Pyramid Pruning, and Early Exit"
+2603.00510,token,"published, image tokens",What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models
+2603.01236,token,"published, image tokens",AgilePruner: An Empirical Study of Attention and Diversity for Adaptive Visual Token Pruning in Large Vision-Language Models
+2603.09480,token,"published, image tokens","Prune Redundancy, Preserve Essence: Vision Token Compression in VLMs via Synergistic Importance-Diversity"
+2604.07812,token,"published, image tokens",HAWK: Head Importance-Aware Visual Token Pruning in Multimodal Models
+2604.11240,token,"published, image tokens",Decoupled Similarity for Task-Aware Token Pruning in Large Vision-Language Models
+2604.17087,token,"published, image tokens",EvoComp: Learning Visual Token Compression for Multimodal Large Language Models via Semantic-Guided Evolutionary Labeling
+2604.23950,token,"published, image tokens",LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models
+2606.01711,token,"published, image tokens",Improving Visual Token Reduction via Rectifying Distortions for Efficient Multimodal LLM Inference
+2606.14277,token,"published, image tokens",One Layer's Trash is Another Layer's Treasure: Adaptive Layer-wise Visual Token Selection in LVLMs
+2606.24165,token,"published, image tokens",Spectral Evolution-Guided Token Pruning in Multimodal Large Language Models
+2606.24156,token,"published, image tokens",Accelerating Multimodal Large Language Models with Prior-Corrected Token Reduction
+2607.02484,token,"published, image tokens",Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning
+2607.07033,token,"published, image tokens",AnchorPrune: Relevance-Anchored Contextual Expansion for Visual Token Pruning
+2607.10640,token,"published, image tokens",Spectral Heat Flow for Conservative Token Condensation in Vision-Language Models
+2607.12756,token,"published, image tokens",VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression
+2607.20357,token,"published, image tokens","Look Less, Think Faster: Joint Token-Compute Adaptation for Multimodal LLMs"
+2607.23046,token,"published, image tokens",Structured Redundancy Modeling for Efficient Visual Token Pruning in High-Resolution MLLMs
+2608.23921,token,"published, image tokens",HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment
+2608.26806,token,"published, image tokens",Multi-Image Visual Token Pruning in Large Visual Language Models
+2609.01004,token,"published, image tokens",SinkPruner: Sink-Free Visual Token Pruning for Multimodal Large Language Models
+2609.03158,token,"published, image tokens",Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization
+2609.25635,token,"published, image tokens",Shallow to Deep: Aligning Token Pruning with Stage-wise Roles in LVLMs
+2610.07729,token,"published, image tokens",Foveated Compression: Selective High-Resolution Preservation for Token-Efficient VLMs
+2610.11251,token,"published, image tokens",V-CoLA: Vision Token Compression with Linear Attention
+2610.23324,token,"published, image tokens",CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models
+2610.36986,token,"published, image tokens",LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models
+2610.38303,token,"published, image tokens",Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance
+2611.02284,token,"published, image tokens",SVD-Prune: Spectral Vision Token Pruning under Extreme Compression
+2611.20505,token,"published, image tokens",How Reliable Is Visual Token Selection? Rethinking Pruning in Multimodal LLMs
+2612.06846,token,"published, image tokens",SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding
+2612.08889,token,"published, image tokens",Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs
+2612.10826,token,"published, image tokens",PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition
+2612.10361,token,"published, image tokens",How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning

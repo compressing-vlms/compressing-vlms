@@ -1,0 +1,68 @@
+% Figure 1: where compression acts in a VLM (a), and the grid that organizes the survey (b).
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing}
+\definecolor{wcol}{HTML}{0072B2}   % weights
+\definecolor{tcol}{HTML}{D55E00}   % visual tokens
+\definecolor{ccol}{HTML}{6A3D9A}   % cache
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize,>={Stealth[length=4pt]},
+  box/.style={draw,thick,rounded corners=2pt,align=center,minimum height=10mm,inner sep=3pt,fill=white},
+  tag/.style={align=left,font=\scriptsize,inner sep=1.5pt},
+  num/.style={circle,draw,thick,inner sep=0.8pt,font=\scriptsize\bfseries,fill=white}]
+
+% ---------------------------------------------------------------- (a) pipeline
+\node[font=\small\bfseries,anchor=west] at (-0.15,1.45) {(a)};
+\node[box,minimum width=13mm] (img) at (0.65,0) {image,\\video};
+\node[box,minimum width=17mm] (enc) at (2.95,0) {vision\\encoder};
+\node[box,minimum width=17mm] (con) at (5.45,0) {connector};
+\node[box,minimum width=26mm,minimum height=13mm] (lm) at (10.45,0) {language model\\($L$ layers)};
+\node[box,minimum width=13mm] (ans) at (13.7,0) {answer};
+\node[box,minimum width=26mm,minimum height=7mm,draw=ccol,line width=1.2pt] (kv) at (10.45,-1.75) {key-value (KV) cache};
+% tokens
+\foreach \k in {0,...,6}{\draw[thick,draw=tcol,fill=tcol!25] (6.95+0.21*\k,-0.10) rectangle ++(0.15,0.36);}
+\foreach \k in {0,...,1}{\draw[thick,draw=black,fill=black!8] (6.95+0.21*7+0.21*\k,-0.10) rectangle ++(0.15,0.36);}
+\node[tag,anchor=north,align=center] at (7.95,-0.16) {$N_v$ visual and\\$N_t$ text tokens};
+\draw[->,thick] (img) -- (enc);
+\draw[->,thick] (enc) -- (con);
+\draw[->,thick] (con) -- (6.88,0.07);
+\draw[->,thick] (8.9,0.07) -- (lm.west|-0,0.07);
+\draw[->,thick] (lm) -- (ans);
+\draw[<->,thick,ccol] (lm) -- (kv);
+\node[tag,anchor=west] at (11.95,-0.85) {one token at a time};
+% what is compressed
+\draw[wcol,thick,decorate,decoration={brace,amplitude=4pt}] (2.05,0.82) -- (11.8,0.82);
+\node[font=\scriptsize\bfseries,anchor=south] at (6.95,0.93) {weights: Sections 3 to 5};
+\node[font=\scriptsize\bfseries,anchor=north] at (5.6,-0.95) {visual tokens: Section 6};
+\draw[tcol,thick,->] (6.45,-0.98) -- (7.0,-0.2);
+\node[font=\scriptsize\bfseries,anchor=east] at (9.05,-1.75) {KV cache: Section 6};
+
+% ---------------------------------------------------------------- (b) grid
+\begin{scope}[yshift=-29mm]
+\node[font=\small\bfseries,anchor=west] at (-0.15,0.25) {(b)};
+\def\xa{2.0}\def\xb{6.05}\def\xc{10.1}\def\xd{14.35}
+\def\rowA{-0.25}\def\rowB{-1.55}\def\rowC{-2.85}\def\rowD{-4.15}
+\foreach \x/\t in {\xa/{Fewer bits\\(quantization)},\xb/{Fewer dimensions\\(low rank)},\xc/{Fewer elements\\(pruning, merging, eviction)}}
+  \node[anchor=west,font=\scriptsize\bfseries,align=left] at (\x,0.2) {\t};
+\foreach \y in {\rowA,\rowB,\rowC,\rowD} \draw[thick] (-0.1,\y) -- (\xd,\y);
+\fill[wcol] (-0.1,-1.05) rectangle ++(0.12,0.3);
+\fill[tcol] (-0.1,-2.35) rectangle ++(0.12,0.3);
+\fill[ccol] (-0.1,-3.65) rectangle ++(0.12,0.3);
+\node[anchor=west,font=\scriptsize\bfseries,align=left] at (0.08,-0.9) {Weights};
+\node[anchor=west,font=\scriptsize\bfseries,align=left] at (0.08,-2.2) {Visual tokens};
+\node[anchor=west,font=\scriptsize\bfseries,align=left] at (0.08,-3.5) {KV cache};
+\tikzset{cell/.style={anchor=west,font=\scriptsize,align=left,text width=37mm,inner sep=1pt}}
+\node[cell] at (\xa,-0.9) {Q-VLM, MBQ, MQuant, MASQuant, SplitQ, RRQ\\\textbf{79 papers}};
+\node[cell] at (\xb,-0.9) {CASP, QSVD, WSVD, LLaVA-FA, JW-SVD, LSVD\\\textbf{9 papers}};
+\node[cell,text width=41mm] at (\xc,-0.9) {ECoFLaP, MULTIFLOW, TAMP, ATV-Pruning, MAEP\\\textbf{41 papers}};
+\node[cell] at (\xa,-2.2) {activation quantization, with the weights (W$a$A$b$)};
+\node[cell] at (\xb,-2.2) {learned queries and transform bases in the connector};
+\node[cell,text width=41mm] at (\xc,-2.2) {FastV, SparseVLM, VisionZip, DivPrune, CDPruner\\\textbf{about 480 papers}};
+\node[cell] at (\xa,-3.5) {VidKV, CalibQuant, HeadGuard\\\textbf{6 papers}};
+\node[cell] at (\xb,-3.5) {WSVD, MHA2MLA-VLM, TraceKV\\\textbf{3 papers}};
+\node[cell,text width=41mm] at (\xc,-3.5) {LOOK-M, VL-Cache, MixKV, TGV-KV, InfiniPot-V\\\textbf{51 papers}};
+\end{scope}
+\end{tikzpicture}
+\end{document}

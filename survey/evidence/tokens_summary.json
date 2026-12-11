@@ -1,0 +1,3514 @@
+{
+ "papers": 73,
+ "scores": 6203,
+ "full_model": {
+  "GQA": {
+   "papers": 64,
+   "distinct": 13,
+   "modal": [
+    61.9,
+    38
+   ],
+   "range": [
+    60.45,
+    62.9
+   ]
+  },
+  "MMBench": {
+   "papers": 65,
+   "distinct": 16,
+   "modal": [
+    64.7,
+    26
+   ],
+   "range": [
+    59.63,
+    66.31
+   ]
+  },
+  "MME": {
+   "papers": 58,
+   "distinct": 18,
+   "modal": [
+    1862.0,
+    25
+   ],
+   "range": [
+    1476.9,
+    1864.0
+   ]
+  },
+  "POPE": {
+   "papers": 64,
+   "distinct": 14,
+   "modal": [
+    85.9,
+    47
+   ],
+   "range": [
+    80.1,
+    86.96
+   ]
+  },
+  "ScienceQA": {
+   "papers": 64,
+   "distinct": 17,
+   "modal": [
+    69.5,
+    37
+   ],
+   "range": [
+    66.09,
+    70.43
+   ]
+  },
+  "VQAv2": {
+   "papers": 43,
+   "distinct": 9,
+   "modal": [
+    78.5,
+    33
+   ],
+   "range": [
+    75.84,
+    79.1
+   ]
+  },
+  "TextVQA": {
+   "papers": 55,
+   "distinct": 6,
+   "modal": [
+    58.2,
+    44
+   ],
+   "range": [
+    46.1,
+    58.6
+   ]
+  }
+ },
+ "retention": {
+  "64/GQA": {
+   "n": 34,
+   "median": 94.2,
+   "q1": 91.4,
+   "q3": 95.2
+  },
+  "64/MMBench": {
+   "n": 30,
+   "median": 95.8,
+   "q1": 94.6,
+   "q3": 96.9
+  },
+  "64/MME": {
+   "n": 28,
+   "median": 93.8,
+   "q1": 91.7,
+   "q3": 94.2
+  },
+  "64/POPE": {
+   "n": 32,
+   "median": 99.4,
+   "q1": 96.5,
+   "q3": 100.6
+  },
+  "64/ScienceQA": {
+   "n": 32,
+   "median": 99.1,
+   "q1": 98.4,
+   "q3": 100.1
+  },
+  "64/TextVQA": {
+   "n": 28,
+   "median": 95.4,
+   "q1": 94.4,
+   "q3": 96.8
+  },
+  "64/VQAv2": {
+   "n": 23,
+   "median": 96.2,
+   "q1": 94.0,
+   "q3": 96.8
+  },
+  "128/GQA": {
+   "n": 30,
+   "median": 96.3,
+   "q1": 95.2,
+   "q3": 97.3
+  },
+  "128/MMBench": {
+   "n": 27,
+   "median": 97.5,
+   "q1": 96.8,
+   "q3": 98.6
+  },
+  "128/MME": {
+   "n": 26,
+   "median": 96.3,
+   "q1": 95.1,
+   "q3": 97.5
+  },
+  "128/POPE": {
+   "n": 29,
+   "median": 100.3,
+   "q1": 99.6,
+   "q3": 101.2
+  },
+  "128/ScienceQA": {
+   "n": 29,
+   "median": 99.1,
+   "q1": 98.7,
+   "q3": 100.3
+  },
+  "128/TextVQA": {
+   "n": 26,
+   "median": 97.9,
+   "q1": 97.1,
+   "q3": 98.5
+  },
+  "128/VQAv2": {
+   "n": 21,
+   "median": 97.7,
+   "q1": 97.2,
+   "q3": 98.1
+  },
+  "192/GQA": {
+   "n": 18,
+   "median": 97.5,
+   "q1": 97.2,
+   "q3": 98.4
+  },
+  "192/MMBench": {
+   "n": 16,
+   "median": 98.7,
+   "q1": 98.3,
+   "q3": 99.5
+  },
+  "192/MME": {
+   "n": 15,
+   "median": 97.1,
+   "q1": 96.6,
+   "q3": 99.0
+  },
+  "192/POPE": {
+   "n": 18,
+   "median": 100.6,
+   "q1": 100.3,
+   "q3": 101.1
+  },
+  "192/ScienceQA": {
+   "n": 18,
+   "median": 99.4,
+   "q1": 98.9,
+   "q3": 100.2
+  },
+  "192/TextVQA": {
+   "n": 17,
+   "median": 99.1,
+   "q1": 98.5,
+   "q3": 99.4
+  },
+  "192/VQAv2": {
+   "n": 12,
+   "median": 98.6,
+   "q1": 97.6,
+   "q3": 99.1
+  }
+ },
+ "agreement": [
+  {
+   "method": "FastV",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 40,
+   "distinct": 14,
+   "modal": 46.1,
+   "modal_share": 0.6,
+   "modal_first": "2410.17247",
+   "range": 13.6
+  },
+  {
+   "method": "FastV",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 40,
+   "distinct": 15,
+   "modal": 51.1,
+   "modal_share": 0.53,
+   "modal_first": "2410.17247",
+   "range": 19.0
+  },
+  {
+   "method": "FastV",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 39,
+   "distinct": 12,
+   "modal": 49.6,
+   "modal_share": 0.64,
+   "modal_first": "2410.04417",
+   "range": 7.3
+  },
+  {
+   "method": "FastV",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 39,
+   "distinct": 13,
+   "modal": 60.2,
+   "modal_share": 0.51,
+   "modal_first": "2410.17247",
+   "range": 10.0
+  },
+  {
+   "method": "FastV",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 38,
+   "distinct": 15,
+   "modal": 48.0,
+   "modal_share": 0.5,
+   "modal_first": "2410.17247",
+   "range": 38.6
+  },
+  {
+   "method": "FastV",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 38,
+   "distinct": 18,
+   "modal": 48.0,
+   "modal_share": 0.42,
+   "modal_first": "2412.04467",
+   "range": 39.8
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 38,
+   "distinct": 9,
+   "modal": 52.7,
+   "modal_share": 0.58,
+   "modal_first": "2410.17247",
+   "range": 10.9
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 38,
+   "distinct": 10,
+   "modal": 62.2,
+   "modal_share": 0.58,
+   "modal_first": "2410.17247",
+   "range": 7.6
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 38,
+   "distinct": 9,
+   "modal": 56.0,
+   "modal_share": 0.61,
+   "modal_first": "2410.17247",
+   "range": 4.8
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 38,
+   "distinct": 10,
+   "modal": 67.1,
+   "modal_share": 0.61,
+   "modal_first": "2410.17247",
+   "range": 2.3
+  },
+  {
+   "method": "FastV",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 37,
+   "distinct": 13,
+   "modal": 47.8,
+   "modal_share": 0.57,
+   "modal_first": "2410.17247",
+   "range": 23.2
+  },
+  {
+   "method": "FastV",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 37,
+   "distinct": 11,
+   "modal": 56.1,
+   "modal_share": 0.65,
+   "modal_first": "2410.04417",
+   "range": 9.4
+  },
+  {
+   "method": "FastV",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 37,
+   "distinct": 14,
+   "modal": 59.6,
+   "modal_share": 0.46,
+   "modal_first": "2412.04467",
+   "range": 27.6
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 37,
+   "distinct": 10,
+   "modal": 75.1,
+   "modal_share": 0.57,
+   "modal_first": "2412.04467",
+   "range": 19.0
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 37,
+   "distinct": 8,
+   "modal": 80.5,
+   "modal_share": 0.59,
+   "modal_first": "2412.04467",
+   "range": 5.7
+  },
+  {
+   "method": "FastV",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 36,
+   "distinct": 12,
+   "modal": 50.6,
+   "modal_share": 0.53,
+   "modal_first": "2410.17247",
+   "range": 17.4
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 36,
+   "distinct": 11,
+   "modal": 56.2,
+   "modal_share": 0.58,
+   "modal_first": "2410.17247",
+   "range": 18.2
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 36,
+   "distinct": 9,
+   "modal": 51.8,
+   "modal_share": 0.58,
+   "modal_first": "2410.17247",
+   "range": 20.9
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 36,
+   "distinct": 10,
+   "modal": 60.0,
+   "modal_share": 0.58,
+   "modal_first": "2410.17247",
+   "range": 4.5
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 36,
+   "distinct": 8,
+   "modal": 54.9,
+   "modal_share": 0.61,
+   "modal_first": "2410.17247",
+   "range": 14.5
+  },
+  {
+   "method": "FastV",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 34,
+   "distinct": 12,
+   "modal": 1256.0,
+   "modal_share": 0.5,
+   "modal_first": "2410.17247",
+   "range": 803.7
+  },
+  {
+   "method": "FastV",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 34,
+   "distinct": 10,
+   "modal": 1490.0,
+   "modal_share": 0.65,
+   "modal_first": "2410.04417",
+   "range": 350.4
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 33,
+   "distinct": 10,
+   "modal": 1505.0,
+   "modal_share": 0.61,
+   "modal_first": "2410.17247",
+   "range": 596.6
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 33,
+   "distinct": 7,
+   "modal": 1696.0,
+   "modal_share": 0.61,
+   "modal_first": "2410.17247",
+   "range": 361.7
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 33,
+   "distinct": 8,
+   "modal": 55.1,
+   "modal_share": 0.76,
+   "modal_first": "2412.04467",
+   "range": 2.6
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 33,
+   "distinct": 8,
+   "modal": 77.0,
+   "modal_share": 0.79,
+   "modal_first": "2412.04467",
+   "range": 9.5
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 33,
+   "distinct": 6,
+   "modal": 69.0,
+   "modal_share": 0.85,
+   "modal_first": "2412.04467",
+   "range": 2.4
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 32,
+   "distinct": 7,
+   "modal": 57.6,
+   "modal_share": 0.78,
+   "modal_first": "2412.04467",
+   "range": 1.0
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 32,
+   "distinct": 8,
+   "modal": 83.2,
+   "modal_share": 0.69,
+   "modal_first": "2412.04467",
+   "range": 2.1
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 32,
+   "distinct": 7,
+   "modal": 68.9,
+   "modal_share": 0.62,
+   "modal_first": "2412.04467",
+   "range": 0.8
+  },
+  {
+   "method": "PDrop",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 31,
+   "distinct": 11,
+   "modal": 47.5,
+   "modal_share": 0.39,
+   "modal_first": "2410.17247",
+   "range": 15.2
+  },
+  {
+   "method": "PDrop",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 31,
+   "distinct": 8,
+   "modal": 57.1,
+   "modal_share": 0.48,
+   "modal_first": "2410.17247",
+   "range": 5.5
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 31,
+   "distinct": 8,
+   "modal": 55.5,
+   "modal_share": 0.77,
+   "modal_first": "2412.04467",
+   "range": 12.7
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 31,
+   "distinct": 8,
+   "modal": 56.8,
+   "modal_share": 0.68,
+   "modal_first": "2412.04467",
+   "range": 12.6
+  },
+  {
+   "method": "PDrop",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 30,
+   "distinct": 10,
+   "modal": 69.2,
+   "modal_share": 0.27,
+   "modal_first": "2505.22654",
+   "range": 2.1
+  },
+  {
+   "method": "PDrop",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 30,
+   "distinct": 9,
+   "modal": 68.4,
+   "modal_share": 0.37,
+   "modal_first": "2410.17247",
+   "range": 1.8
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 30,
+   "distinct": 8,
+   "modal": 1690.0,
+   "modal_share": 0.7,
+   "modal_first": "2412.04467",
+   "range": 327.8
+  },
+  {
+   "method": "PDrop",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 29,
+   "distinct": 11,
+   "modal": 55.9,
+   "modal_share": 0.55,
+   "modal_first": "2503.14075",
+   "range": 42.2
+  },
+  {
+   "method": "PDrop",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 29,
+   "distinct": 8,
+   "modal": 50.6,
+   "modal_share": 0.45,
+   "modal_first": "2410.17247",
+   "range": 10.2
+  },
+  {
+   "method": "PDrop",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 29,
+   "distinct": 9,
+   "modal": 82.3,
+   "modal_share": 0.62,
+   "modal_first": "2410.04417",
+   "range": 14.8
+  },
+  {
+   "method": "PDrop",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 29,
+   "distinct": 9,
+   "modal": 56.6,
+   "modal_share": 0.41,
+   "modal_first": "2410.17247",
+   "range": 4.1
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 29,
+   "distinct": 8,
+   "modal": 60.1,
+   "modal_share": 0.76,
+   "modal_first": "2412.04467",
+   "range": 3.2
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 29,
+   "distinct": 9,
+   "modal": 62.0,
+   "modal_share": 0.59,
+   "modal_first": "2412.04467",
+   "range": 2.1
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 29,
+   "distinct": 11,
+   "modal": 1762.0,
+   "modal_share": 0.31,
+   "modal_first": "2503.14075",
+   "range": 344.3
+  },
+  {
+   "method": "PDrop",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 28,
+   "distinct": 11,
+   "modal": 58.8,
+   "modal_share": 0.39,
+   "modal_first": "2410.17247",
+   "range": 29.9
+  },
+  {
+   "method": "PDrop",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 28,
+   "distinct": 8,
+   "modal": 61.6,
+   "modal_share": 0.39,
+   "modal_first": "2410.17247",
+   "range": 7.8
+  },
+  {
+   "method": "PDrop",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 28,
+   "distinct": 9,
+   "modal": 1761.0,
+   "modal_share": 0.39,
+   "modal_first": "2410.17247",
+   "range": 378.5
+  },
+  {
+   "method": "FastV",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 27,
+   "distinct": 10,
+   "modal": 55.0,
+   "modal_share": 0.56,
+   "modal_first": "2412.04467",
+   "range": 25.0
+  },
+  {
+   "method": "PDrop",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 27,
+   "distinct": 9,
+   "modal": 1561.0,
+   "modal_share": 0.44,
+   "modal_first": "2410.17247",
+   "range": 783.8
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 27,
+   "distinct": 8,
+   "modal": 68.2,
+   "modal_share": 0.67,
+   "modal_first": "2412.04467",
+   "range": 11.7
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 27,
+   "distinct": 8,
+   "modal": 73.8,
+   "modal_share": 0.67,
+   "modal_first": "2412.04467",
+   "range": 4.9
+  },
+  {
+   "method": "FastV",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 26,
+   "distinct": 9,
+   "modal": 61.8,
+   "modal_share": 0.58,
+   "modal_first": "2412.04467",
+   "range": 10.9
+  },
+  {
+   "method": "FastV",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 26,
+   "distinct": 10,
+   "modal": 67.3,
+   "modal_share": 0.54,
+   "modal_first": "2410.17247",
+   "range": 17.0
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 26,
+   "distinct": 5,
+   "modal": 57.6,
+   "modal_share": 0.69,
+   "modal_first": "2410.17247",
+   "range": 2.6
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 26,
+   "distinct": 8,
+   "modal": 83.6,
+   "modal_share": 0.65,
+   "modal_first": "2412.04467",
+   "range": 5.9
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 26,
+   "distinct": 8,
+   "modal": 69.1,
+   "modal_share": 0.62,
+   "modal_first": "2410.17247",
+   "range": 1.8
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 26,
+   "distinct": 6,
+   "modal": 72.4,
+   "modal_share": 0.81,
+   "modal_first": "2412.04467",
+   "range": 4.6
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 26,
+   "distinct": 5,
+   "modal": 75.6,
+   "modal_share": 0.85,
+   "modal_first": "2412.04467",
+   "range": 2.9
+  },
+  {
+   "method": "FastV",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 25,
+   "distinct": 10,
+   "modal": 52.7,
+   "modal_share": 0.56,
+   "modal_first": "2410.17247",
+   "range": 5.8
+  },
+  {
+   "method": "FastV",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 25,
+   "distinct": 10,
+   "modal": 64.8,
+   "modal_share": 0.6,
+   "modal_first": "2410.04417",
+   "range": 22.7
+  },
+  {
+   "method": "FastV",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 25,
+   "distinct": 8,
+   "modal": 52.5,
+   "modal_share": 0.68,
+   "modal_first": "2410.04417",
+   "range": 14.3
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 25,
+   "distinct": 5,
+   "modal": 56.1,
+   "modal_share": 0.72,
+   "modal_first": "2410.17247",
+   "range": 13.4
+  },
+  {
+   "method": "FastV",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 24,
+   "distinct": 10,
+   "modal": 61.2,
+   "modal_share": 0.58,
+   "modal_first": "2410.17247",
+   "range": 6.7
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 24,
+   "distinct": 7,
+   "modal": 62.5,
+   "modal_share": 0.67,
+   "modal_first": "2410.17247",
+   "range": 3.4
+  },
+  {
+   "method": "PDrop",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 22,
+   "distinct": 10,
+   "modal": 69.2,
+   "modal_share": 0.45,
+   "modal_first": "2503.14075",
+   "range": 17.0
+  },
+  {
+   "method": "PDrop",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 22,
+   "distinct": 6,
+   "modal": 57.3,
+   "modal_share": 0.45,
+   "modal_first": "2410.17247",
+   "range": 2.3
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 22,
+   "distinct": 4,
+   "modal": 59.3,
+   "modal_share": 0.86,
+   "modal_first": "2412.04467",
+   "range": 0.1
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 22,
+   "distinct": 5,
+   "modal": 85.3,
+   "modal_share": 0.77,
+   "modal_first": "2412.04467",
+   "range": 1.4
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 22,
+   "distinct": 5,
+   "modal": 68.9,
+   "modal_share": 0.82,
+   "modal_first": "2412.04467",
+   "range": 0.5
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 22,
+   "distinct": 5,
+   "modal": 57.3,
+   "modal_share": 0.82,
+   "modal_first": "2412.04467",
+   "range": 12.5
+  },
+  {
+   "method": "FastV",
+   "tokens": 192,
+   "benchmark": "MME",
+   "papers": 21,
+   "distinct": 7,
+   "modal": 1612.0,
+   "modal_share": 0.62,
+   "modal_first": "2410.17247",
+   "range": 330.3
+  },
+  {
+   "method": "PDrop",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 21,
+   "distinct": 9,
+   "modal": 72.9,
+   "modal_share": 0.48,
+   "modal_first": "2503.14075",
+   "range": 10.4
+  },
+  {
+   "method": "PDrop",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 21,
+   "distinct": 7,
+   "modal": 82.3,
+   "modal_share": 0.71,
+   "modal_first": "2410.04417",
+   "range": 4.5
+  },
+  {
+   "method": "PDrop",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 21,
+   "distinct": 9,
+   "modal": 69.2,
+   "modal_share": 0.24,
+   "modal_first": "2410.17247",
+   "range": 1.8
+  },
+  {
+   "method": "PDrop",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 21,
+   "distinct": 5,
+   "modal": 56.5,
+   "modal_share": 0.48,
+   "modal_first": "2410.17247",
+   "range": 1.0
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 192,
+   "benchmark": "MME",
+   "papers": 21,
+   "distinct": 5,
+   "modal": 1721.0,
+   "modal_share": 0.76,
+   "modal_first": "2410.17247",
+   "range": 336.9
+  },
+  {
+   "method": "PDrop",
+   "tokens": 192,
+   "benchmark": "MME",
+   "papers": 20,
+   "distinct": 6,
+   "modal": 1797.0,
+   "modal_share": 0.5,
+   "modal_first": "2410.17247",
+   "range": 398.0
+  },
+  {
+   "method": "PDrop",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 19,
+   "distinct": 5,
+   "modal": 63.3,
+   "modal_share": 0.53,
+   "modal_first": "2410.17247",
+   "range": 2.1
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 19,
+   "distinct": 6,
+   "modal": 63.0,
+   "modal_share": 0.74,
+   "modal_first": "2412.04467",
+   "range": 2.0
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 192,
+   "benchmark": "MME",
+   "papers": 19,
+   "distinct": 6,
+   "modal": 1783.0,
+   "modal_share": 0.63,
+   "modal_first": "2503.14075",
+   "range": 337.3
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 18,
+   "distinct": 9,
+   "modal": 68.0,
+   "modal_share": 0.39,
+   "modal_first": "2506.10967",
+   "range": 2.5
+  },
+  {
+   "method": "SparseVLM",
+   "tokens": 192,
+   "benchmark": "VQAv2",
+   "papers": 18,
+   "distinct": 4,
+   "modal": 75.6,
+   "modal_share": 0.78,
+   "modal_first": "2412.04467",
+   "range": 2.8
+  },
+  {
+   "method": "VisionZip",
+   "tokens": 192,
+   "benchmark": "VQAv2",
+   "papers": 18,
+   "distinct": 5,
+   "modal": 76.8,
+   "modal_share": 0.67,
+   "modal_first": "2412.04467",
+   "range": 2.0
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 17,
+   "distinct": 8,
+   "modal": 57.5,
+   "modal_share": 0.41,
+   "modal_first": "2505.22038",
+   "range": 7.7
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 17,
+   "distinct": 9,
+   "modal": 60.1,
+   "modal_share": 0.35,
+   "modal_first": "2506.10967",
+   "range": 6.7
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 17,
+   "distinct": 9,
+   "modal": 85.5,
+   "modal_share": 0.35,
+   "modal_first": "2506.10967",
+   "range": 18.7
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 17,
+   "distinct": 11,
+   "modal": 87.0,
+   "modal_share": 0.35,
+   "modal_first": "2506.10967",
+   "range": 2.4
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 17,
+   "distinct": 11,
+   "modal": 68.6,
+   "modal_share": 0.29,
+   "modal_first": "2506.10967",
+   "range": 1.5
+  },
+  {
+   "method": "FastV",
+   "tokens": 192,
+   "benchmark": "VQAv2",
+   "papers": 17,
+   "distinct": 6,
+   "modal": 67.1,
+   "modal_share": 0.65,
+   "modal_first": "2412.04467",
+   "range": 7.6
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 16,
+   "distinct": 8,
+   "modal": 59.4,
+   "modal_share": 0.38,
+   "modal_first": "2506.10967",
+   "range": 0.8
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 16,
+   "distinct": 12,
+   "modal": 61.5,
+   "modal_share": 0.31,
+   "modal_first": "2506.10967",
+   "range": 4.2
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 15,
+   "distinct": 8,
+   "modal": 54.5,
+   "modal_share": 0.47,
+   "modal_first": "2506.10967",
+   "range": 16.1
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 15,
+   "distinct": 11,
+   "modal": 55.9,
+   "modal_share": 0.27,
+   "modal_first": "2506.10967",
+   "range": 14.5
+  },
+  {
+   "method": "ToMe",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 15,
+   "distinct": 3,
+   "modal": 48.6,
+   "modal_share": 0.87,
+   "modal_first": "2410.04417",
+   "range": 8.0
+  },
+  {
+   "method": "ToMe",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 15,
+   "distinct": 3,
+   "modal": 43.7,
+   "modal_share": 0.87,
+   "modal_first": "2410.04417",
+   "range": 15.1
+  },
+  {
+   "method": "ToMe",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 15,
+   "distinct": 3,
+   "modal": 50.0,
+   "modal_share": 0.87,
+   "modal_first": "2410.04417",
+   "range": 18.0
+  },
+  {
+   "method": "ToMe",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 15,
+   "distinct": 3,
+   "modal": 45.3,
+   "modal_share": 0.87,
+   "modal_first": "2410.04417",
+   "range": 21.5
+  },
+  {
+   "method": "ToMe",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 15,
+   "distinct": 3,
+   "modal": 52.4,
+   "modal_share": 0.87,
+   "modal_first": "2410.04417",
+   "range": 6.3
+  },
+  {
+   "method": "ToMe",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 15,
+   "distinct": 3,
+   "modal": 53.3,
+   "modal_share": 0.87,
+   "modal_first": "2410.04417",
+   "range": 7.4
+  },
+  {
+   "method": "ToMe",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 15,
+   "distinct": 3,
+   "modal": 59.6,
+   "modal_share": 0.87,
+   "modal_first": "2410.04417",
+   "range": 8.8
+  },
+  {
+   "method": "ToMe",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 15,
+   "distinct": 3,
+   "modal": 49.1,
+   "modal_share": 0.87,
+   "modal_first": "2410.04417",
+   "range": 18.8
+  },
+  {
+   "method": "PDrop",
+   "tokens": 192,
+   "benchmark": "VQAv2",
+   "papers": 14,
+   "distinct": 6,
+   "modal": 75.1,
+   "modal_share": 0.64,
+   "modal_first": "2503.14075",
+   "range": 1.7
+  },
+  {
+   "method": "ToMe",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 14,
+   "distinct": 3,
+   "modal": 1138.0,
+   "modal_share": 0.86,
+   "modal_first": "2410.04417",
+   "range": 667.3
+  },
+  {
+   "method": "ToMe",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 14,
+   "distinct": 3,
+   "modal": 1343.0,
+   "modal_share": 0.86,
+   "modal_first": "2410.04417",
+   "range": 581.4
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 14,
+   "distinct": 9,
+   "modal": 55.4,
+   "modal_share": 0.36,
+   "modal_first": "2604.23950",
+   "range": 4.8
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 14,
+   "distinct": 9,
+   "modal": 80.4,
+   "modal_share": 0.36,
+   "modal_first": "2604.23950",
+   "range": 18.7
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 14,
+   "distinct": 11,
+   "modal": 69.1,
+   "modal_share": 0.29,
+   "modal_first": "2604.23950",
+   "range": 3.2
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 13,
+   "distinct": 11,
+   "modal": 1334.7,
+   "modal_share": 0.23,
+   "modal_first": "2506.10967",
+   "range": 339.7
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 13,
+   "distinct": 10,
+   "modal": 1405.1,
+   "modal_share": 0.31,
+   "modal_first": "2506.10967",
+   "range": 350.0
+  },
+  {
+   "method": "ToMe",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 13,
+   "distinct": 3,
+   "modal": 52.5,
+   "modal_share": 0.85,
+   "modal_first": "2410.04417",
+   "range": 32.7
+  },
+  {
+   "method": "ToMe",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 13,
+   "distinct": 3,
+   "modal": 62.8,
+   "modal_share": 0.85,
+   "modal_first": "2410.04417",
+   "range": 24.4
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 13,
+   "distinct": 8,
+   "modal": 61.3,
+   "modal_share": 0.38,
+   "modal_first": "2603.01236",
+   "range": 4.4
+  },
+  {
+   "method": "DART",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 12,
+   "distinct": 6,
+   "modal": 69.3,
+   "modal_share": 0.33,
+   "modal_first": "2506.10967",
+   "range": 2.0
+  },
+  {
+   "method": "DART",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 12,
+   "distinct": 5,
+   "modal": 69.1,
+   "modal_share": 0.67,
+   "modal_first": "2505.10118",
+   "range": 2.6
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 12,
+   "distinct": 6,
+   "modal": 74.1,
+   "modal_share": 0.58,
+   "modal_first": "2506.10967",
+   "range": 1.8
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 12,
+   "distinct": 6,
+   "modal": 76.0,
+   "modal_share": 0.58,
+   "modal_first": "2506.10967",
+   "range": 1.8
+  },
+  {
+   "method": "ToMe",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 12,
+   "distinct": 3,
+   "modal": 54.3,
+   "modal_share": 0.83,
+   "modal_first": "2410.04417",
+   "range": 5.2
+  },
+  {
+   "method": "ToMe",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 12,
+   "distinct": 3,
+   "modal": 60.5,
+   "modal_share": 0.83,
+   "modal_first": "2410.04417",
+   "range": 2.1
+  },
+  {
+   "method": "ToMe",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 12,
+   "distinct": 3,
+   "modal": 65.2,
+   "modal_share": 0.83,
+   "modal_first": "2410.04417",
+   "range": 3.8
+  },
+  {
+   "method": "ToMe",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 12,
+   "distinct": 3,
+   "modal": 52.1,
+   "modal_share": 0.83,
+   "modal_first": "2410.04417",
+   "range": 17.7
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 12,
+   "distinct": 11,
+   "modal": 1689.0,
+   "modal_share": 0.17,
+   "modal_first": "2604.23950",
+   "range": 336.1
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 12,
+   "distinct": 7,
+   "modal": 55.8,
+   "modal_share": 0.33,
+   "modal_first": "2603.01236",
+   "range": 20.2
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 12,
+   "distinct": 9,
+   "modal": 58.2,
+   "modal_share": 0.25,
+   "modal_first": "2604.23950",
+   "range": 1.3
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 12,
+   "distinct": 7,
+   "modal": 62.7,
+   "modal_share": 0.42,
+   "modal_first": "2603.01236",
+   "range": 2.8
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 12,
+   "distinct": 9,
+   "modal": 84.6,
+   "modal_share": 0.33,
+   "modal_first": "2604.23950",
+   "range": 4.1
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 12,
+   "distinct": 9,
+   "modal": 69.1,
+   "modal_share": 0.25,
+   "modal_first": "2604.23950",
+   "range": 1.8
+  },
+  {
+   "method": "DART",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 11,
+   "distinct": 6,
+   "modal": 54.7,
+   "modal_share": 0.36,
+   "modal_first": "2506.10967",
+   "range": 5.6
+  },
+  {
+   "method": "DART",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 11,
+   "distinct": 6,
+   "modal": 59.5,
+   "modal_share": 0.36,
+   "modal_first": "2506.10967",
+   "range": 5.8
+  },
+  {
+   "method": "DART",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 11,
+   "distinct": 6,
+   "modal": 73.9,
+   "modal_share": 0.45,
+   "modal_first": "2505.10118",
+   "range": 9.7
+  },
+  {
+   "method": "DART",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 11,
+   "distinct": 5,
+   "modal": 54.7,
+   "modal_share": 0.36,
+   "modal_first": "2506.10967",
+   "range": 13.5
+  },
+  {
+   "method": "DART",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 11,
+   "distinct": 5,
+   "modal": 57.9,
+   "modal_share": 0.45,
+   "modal_first": "2506.10967",
+   "range": 1.8
+  },
+  {
+   "method": "DART",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 11,
+   "distinct": 5,
+   "modal": 60.7,
+   "modal_share": 0.45,
+   "modal_first": "2506.10967",
+   "range": 3.1
+  },
+  {
+   "method": "DART",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 11,
+   "distinct": 6,
+   "modal": 80.4,
+   "modal_share": 0.36,
+   "modal_first": "2506.10967",
+   "range": 4.0
+  },
+  {
+   "method": "DART",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 11,
+   "distinct": 6,
+   "modal": 56.3,
+   "modal_share": 0.36,
+   "modal_first": "2506.10967",
+   "range": 12.9
+  },
+  {
+   "method": "ToMe",
+   "tokens": 192,
+   "benchmark": "MME",
+   "papers": 11,
+   "distinct": 2,
+   "modal": 1563.0,
+   "modal_share": 0.91,
+   "modal_first": "2410.04417",
+   "range": 164.0
+  },
+  {
+   "method": "ToMe",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 11,
+   "distinct": 3,
+   "modal": 72.4,
+   "modal_share": 0.82,
+   "modal_first": "2410.04417",
+   "range": 15.1
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 11,
+   "distinct": 5,
+   "modal": 57.0,
+   "modal_share": 0.64,
+   "modal_first": "2506.22283",
+   "range": 17.5
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 10,
+   "distinct": 6,
+   "modal": 55.3,
+   "modal_share": 0.4,
+   "modal_first": "2505.10118",
+   "range": 10.8
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 10,
+   "distinct": 4,
+   "modal": 65.3,
+   "modal_share": 0.6,
+   "modal_first": "2505.10118",
+   "range": 28.7
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 10,
+   "distinct": 4,
+   "modal": 68.1,
+   "modal_share": 0.6,
+   "modal_first": "2505.10118",
+   "range": 3.0
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 10,
+   "distinct": 4,
+   "modal": 58.1,
+   "modal_share": 0.7,
+   "modal_first": "2505.10118",
+   "range": 6.4
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 10,
+   "distinct": 5,
+   "modal": 67.2,
+   "modal_share": 0.6,
+   "modal_first": "2505.10118",
+   "range": 16.0
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 10,
+   "distinct": 3,
+   "modal": 67.1,
+   "modal_share": 0.7,
+   "modal_first": "2505.10118",
+   "range": 2.0
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 10,
+   "distinct": 9,
+   "modal": 1794.0,
+   "modal_share": 0.2,
+   "modal_first": "2604.23950",
+   "range": 370.9
+  },
+  {
+   "method": "DART",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 9,
+   "distinct": 5,
+   "modal": 1765.0,
+   "modal_share": 0.33,
+   "modal_first": "2505.10118",
+   "range": 399.9
+  },
+  {
+   "method": "DART",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 9,
+   "distinct": 6,
+   "modal": 1840.0,
+   "modal_share": 0.22,
+   "modal_first": "2505.10118",
+   "range": 436.3
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 9,
+   "distinct": 8,
+   "modal": 68.7,
+   "modal_share": 0.22,
+   "modal_first": "2508.09981",
+   "range": 2.0
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 9,
+   "distinct": 3,
+   "modal": 51.9,
+   "modal_share": 0.67,
+   "modal_first": "2505.10118",
+   "range": 10.9
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 9,
+   "distinct": 3,
+   "modal": 53.3,
+   "modal_share": 0.78,
+   "modal_first": "2505.10118",
+   "range": 4.9
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 9,
+   "distinct": 4,
+   "modal": 1554.0,
+   "modal_share": 0.67,
+   "modal_first": "2505.10118",
+   "range": 303.9
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 9,
+   "distinct": 2,
+   "modal": 54.3,
+   "modal_share": 0.89,
+   "modal_first": "2505.10118",
+   "range": 0.3
+  },
+  {
+   "method": "ToMe",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 9,
+   "distinct": 2,
+   "modal": 57.1,
+   "modal_share": 0.89,
+   "modal_first": "2505.10118",
+   "range": 14.6
+  },
+  {
+   "method": "ToMe",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 9,
+   "distinct": 2,
+   "modal": 63.0,
+   "modal_share": 0.89,
+   "modal_first": "2505.10118",
+   "range": 11.5
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 9,
+   "distinct": 5,
+   "modal": 72.7,
+   "modal_share": 0.56,
+   "modal_first": "2603.01236",
+   "range": 5.9
+  },
+  {
+   "method": "DART",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 8,
+   "distinct": 3,
+   "modal": 71.3,
+   "modal_share": 0.5,
+   "modal_first": "2506.10967",
+   "range": 1.1
+  },
+  {
+   "method": "DART",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 8,
+   "distinct": 3,
+   "modal": 74.7,
+   "modal_share": 0.5,
+   "modal_first": "2506.10967",
+   "range": 1.2
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 8,
+   "distinct": 6,
+   "modal": 62.54,
+   "modal_share": 0.25,
+   "modal_first": "2508.18264",
+   "range": 2.7
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 8,
+   "distinct": 7,
+   "modal": 87.0,
+   "modal_share": 0.25,
+   "modal_first": "2508.18264",
+   "range": 1.3
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 8,
+   "distinct": 7,
+   "modal": 56.6,
+   "modal_share": 0.25,
+   "modal_first": "2602.17196",
+   "range": 13.7
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 8,
+   "distinct": 3,
+   "modal": 1549.0,
+   "modal_share": 0.75,
+   "modal_first": "2505.10118",
+   "range": 299.2
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 8,
+   "distinct": 2,
+   "modal": 54.0,
+   "modal_share": 0.75,
+   "modal_first": "2505.10118",
+   "range": 2.0
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 8,
+   "distinct": 4,
+   "modal": 59.6,
+   "modal_share": 0.62,
+   "modal_first": "2505.10118",
+   "range": 3.3
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 8,
+   "distinct": 4,
+   "modal": 75.8,
+   "modal_share": 0.62,
+   "modal_first": "2603.01236",
+   "range": 1.9
+  },
+  {
+   "method": "DART",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 7,
+   "distinct": 5,
+   "modal": 69.8,
+   "modal_share": 0.43,
+   "modal_first": "2505.10118",
+   "range": 3.5
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 7,
+   "distinct": 6,
+   "modal": 60.0,
+   "modal_share": 0.29,
+   "modal_first": "2603.09480",
+   "range": 1.1
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 7,
+   "distinct": 4,
+   "modal": 68.0,
+   "modal_share": 0.57,
+   "modal_first": "2503.14075",
+   "range": 10.7
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 7,
+   "distinct": 4,
+   "modal": 63.4,
+   "modal_share": 0.57,
+   "modal_first": "2503.14075",
+   "range": 5.6
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 7,
+   "distinct": 4,
+   "modal": 78.7,
+   "modal_share": 0.57,
+   "modal_first": "2503.14075",
+   "range": 2.8
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 7,
+   "distinct": 3,
+   "modal": 68.5,
+   "modal_share": 0.71,
+   "modal_first": "2503.14075",
+   "range": 1.0
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 7,
+   "distinct": 3,
+   "modal": 68.8,
+   "modal_share": 0.71,
+   "modal_first": "2505.10118",
+   "range": 6.2
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 192,
+   "benchmark": "MME",
+   "papers": 7,
+   "distinct": 3,
+   "modal": 1632.0,
+   "modal_share": 0.71,
+   "modal_first": "2505.10118",
+   "range": 117.0
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 7,
+   "distinct": 2,
+   "modal": 71.3,
+   "modal_share": 0.86,
+   "modal_first": "2505.10118",
+   "range": 3.2
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 7,
+   "distinct": 2,
+   "modal": 67.9,
+   "modal_share": 0.86,
+   "modal_first": "2505.10118",
+   "range": 1.4
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 7,
+   "distinct": 2,
+   "modal": 54.3,
+   "modal_share": 0.86,
+   "modal_first": "2505.10118",
+   "range": 4.2
+  },
+  {
+   "method": "ToMe",
+   "tokens": 192,
+   "benchmark": "VQAv2",
+   "papers": 7,
+   "distinct": 2,
+   "modal": 68.0,
+   "modal_share": 0.86,
+   "modal_first": "2505.10118",
+   "range": 7.9
+  },
+  {
+   "method": "DART",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 6,
+   "distinct": 4,
+   "modal": 63.6,
+   "modal_share": 0.5,
+   "modal_first": "2505.10118",
+   "range": 2.7
+  },
+  {
+   "method": "DART",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 6,
+   "distinct": 4,
+   "modal": 82.8,
+   "modal_share": 0.5,
+   "modal_first": "2505.10118",
+   "range": 2.2
+  },
+  {
+   "method": "DART",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 6,
+   "distinct": 4,
+   "modal": 57.4,
+   "modal_share": 0.5,
+   "modal_first": "2505.10118",
+   "range": 12.7
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 6,
+   "distinct": 3,
+   "modal": 53.1,
+   "modal_share": 0.67,
+   "modal_first": "2503.14075",
+   "range": 0.6
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 6,
+   "distinct": 3,
+   "modal": 60.0,
+   "modal_share": 0.67,
+   "modal_first": "2503.14075",
+   "range": 12.9
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 6,
+   "distinct": 3,
+   "modal": 54.2,
+   "modal_share": 0.67,
+   "modal_first": "2503.14075",
+   "range": 38.0
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 6,
+   "distinct": 3,
+   "modal": 56.9,
+   "modal_share": 0.67,
+   "modal_first": "2503.14075",
+   "range": 0.7
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 6,
+   "distinct": 2,
+   "modal": 61.1,
+   "modal_share": 0.83,
+   "modal_first": "2503.14075",
+   "range": 0.4
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 6,
+   "distinct": 3,
+   "modal": 56.3,
+   "modal_share": 0.67,
+   "modal_first": "2503.14075",
+   "range": 22.0
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 6,
+   "distinct": 4,
+   "modal": 82.6,
+   "modal_share": 0.5,
+   "modal_first": "2503.14075",
+   "range": 3.5
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 6,
+   "distinct": 3,
+   "modal": 69.2,
+   "modal_share": 0.67,
+   "modal_first": "2503.14075",
+   "range": 1.6
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 6,
+   "distinct": 2,
+   "modal": 67.4,
+   "modal_share": 0.67,
+   "modal_first": "2505.10118",
+   "range": 3.9
+  },
+  {
+   "method": "PruMerge",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 6,
+   "distinct": 1,
+   "modal": 54.3,
+   "modal_share": 1.0,
+   "modal_first": "2505.10118",
+   "range": 0.0
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 6,
+   "distinct": 4,
+   "modal": 59.6,
+   "modal_share": 0.5,
+   "modal_first": "2508.09981",
+   "range": 0.3
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 6,
+   "distinct": 5,
+   "modal": 62.5,
+   "modal_share": 0.33,
+   "modal_first": "2508.09981",
+   "range": 2.4
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 6,
+   "distinct": 6,
+   "modal": 86.57,
+   "modal_share": 0.17,
+   "modal_first": "2506.22283",
+   "range": 2.3
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 6,
+   "distinct": 5,
+   "modal": 68.3,
+   "modal_share": 0.33,
+   "modal_first": "2508.09981",
+   "range": 1.8
+  },
+  {
+   "method": "VisPruner",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 6,
+   "distinct": 4,
+   "modal": 57.7,
+   "modal_share": 0.5,
+   "modal_first": "2606.01711",
+   "range": 16.0
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 58.6,
+   "modal_share": 0.8,
+   "modal_first": "2607.02484",
+   "range": 0.3
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 5,
+   "distinct": 3,
+   "modal": 61.1,
+   "modal_share": 0.6,
+   "modal_first": "2607.02484",
+   "range": 0.8
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 5,
+   "distinct": 5,
+   "modal": 1399.1,
+   "modal_share": 0.2,
+   "modal_first": "2607.02484",
+   "range": 322.4
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 5,
+   "distinct": 3,
+   "modal": 87.5,
+   "modal_share": 0.6,
+   "modal_first": "2610.36986",
+   "range": 0.5
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 68.1,
+   "modal_share": 0.8,
+   "modal_first": "2607.02484",
+   "range": 0.3
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 55.3,
+   "modal_share": 0.4,
+   "modal_first": "2610.36986",
+   "range": 0.8
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 59.9,
+   "modal_share": 0.4,
+   "modal_first": "2610.36986",
+   "range": 0.6
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 5,
+   "distinct": 3,
+   "modal": 62.4,
+   "modal_share": 0.4,
+   "modal_first": "2607.02484",
+   "range": 0.8
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 1431.4,
+   "modal_share": 0.4,
+   "modal_first": "2607.02484",
+   "range": 356.3
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 87.7,
+   "modal_share": 0.4,
+   "modal_first": "2610.36986",
+   "range": 0.6
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 69.0,
+   "modal_share": 0.8,
+   "modal_first": "2607.02484",
+   "range": 0.4
+  },
+  {
+   "method": "CDPruner",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 5,
+   "distinct": 3,
+   "modal": 56.2,
+   "modal_share": 0.6,
+   "modal_first": "2610.36986",
+   "range": 0.3
+  },
+  {
+   "method": "DART",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 60.0,
+   "modal_share": 0.4,
+   "modal_first": "2505.10118",
+   "range": 1.9
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 192,
+   "benchmark": "MME",
+   "papers": 5,
+   "distinct": 5,
+   "modal": 1762.23,
+   "modal_share": 0.2,
+   "modal_first": "2508.18264",
+   "range": 332.6
+  },
+  {
+   "method": "DivPrune",
+   "tokens": 192,
+   "benchmark": "VQAv2",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 75.5,
+   "modal_share": 0.4,
+   "modal_first": "2603.09480",
+   "range": 1.8
+  },
+  {
+   "method": "HiRED",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 57.2,
+   "modal_share": 0.8,
+   "modal_first": "2505.10118",
+   "range": 0.1
+  },
+  {
+   "method": "HiRED",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 61.5,
+   "modal_share": 0.8,
+   "modal_first": "2505.10118",
+   "range": 0.2
+  },
+  {
+   "method": "HiRED",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 1710.0,
+   "modal_share": 0.8,
+   "modal_first": "2505.10118",
+   "range": 4.0
+  },
+  {
+   "method": "HiRED",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 5,
+   "distinct": 1,
+   "modal": 79.8,
+   "modal_share": 1.0,
+   "modal_first": "2505.10118",
+   "range": 0.0
+  },
+  {
+   "method": "HiRED",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 5,
+   "distinct": 1,
+   "modal": 68.1,
+   "modal_share": 1.0,
+   "modal_first": "2505.10118",
+   "range": 0.0
+  },
+  {
+   "method": "HiRED",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 58.7,
+   "modal_share": 0.8,
+   "modal_first": "2505.10118",
+   "range": 0.1
+  },
+  {
+   "method": "HiRED",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 62.8,
+   "modal_share": 0.8,
+   "modal_first": "2505.10118",
+   "range": 0.2
+  },
+  {
+   "method": "HiRED",
+   "tokens": 192,
+   "benchmark": "MME",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 1737.0,
+   "modal_share": 0.8,
+   "modal_first": "2505.10118",
+   "range": 5.0
+  },
+  {
+   "method": "HiRED",
+   "tokens": 192,
+   "benchmark": "POPE",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 82.8,
+   "modal_share": 0.8,
+   "modal_first": "2505.10118",
+   "range": 0.2
+  },
+  {
+   "method": "HiRED",
+   "tokens": 192,
+   "benchmark": "ScienceQA",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 68.4,
+   "modal_share": 0.8,
+   "modal_first": "2505.10118",
+   "range": 0.5
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 192,
+   "benchmark": "GQA",
+   "papers": 5,
+   "distinct": 2,
+   "modal": 58.2,
+   "modal_share": 0.8,
+   "modal_first": "2503.14075",
+   "range": 0.2
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 192,
+   "benchmark": "MMBench",
+   "papers": 5,
+   "distinct": 3,
+   "modal": 62.3,
+   "modal_share": 0.6,
+   "modal_first": "2503.14075",
+   "range": 2.1
+  },
+  {
+   "method": "MustDrop",
+   "tokens": 192,
+   "benchmark": "TextVQA",
+   "papers": 5,
+   "distinct": 3,
+   "modal": 56.5,
+   "modal_share": 0.6,
+   "modal_first": "2503.14075",
+   "range": 16.5
+  },
+  {
+   "method": "TRIM",
+   "tokens": 64,
+   "benchmark": "GQA",
+   "papers": 5,
+   "distinct": 5,
+   "modal": 56.6,
+   "modal_share": 0.2,
+   "modal_first": "2506.10967",
+   "range": 0.8
+  },
+  {
+   "method": "TRIM",
+   "tokens": 64,
+   "benchmark": "MMBench",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 60.9,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 5.8
+  },
+  {
+   "method": "TRIM",
+   "tokens": 64,
+   "benchmark": "MME",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 1350.9,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 314.7
+  },
+  {
+   "method": "TRIM",
+   "tokens": 64,
+   "benchmark": "POPE",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 85.9,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 8.9
+  },
+  {
+   "method": "TRIM",
+   "tokens": 64,
+   "benchmark": "ScienceQA",
+   "papers": 5,
+   "distinct": 3,
+   "modal": 69.0,
+   "modal_share": 0.6,
+   "modal_first": "2506.10967",
+   "range": 0.9
+  },
+  {
+   "method": "TRIM",
+   "tokens": 64,
+   "benchmark": "TextVQA",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 49.7,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 2.0
+  },
+  {
+   "method": "TRIM",
+   "tokens": 64,
+   "benchmark": "VQAv2",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 72.4,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 1.2
+  },
+  {
+   "method": "TRIM",
+   "tokens": 128,
+   "benchmark": "GQA",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 58.4,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 2.0
+  },
+  {
+   "method": "TRIM",
+   "tokens": 128,
+   "benchmark": "MMBench",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 63.0,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 4.9
+  },
+  {
+   "method": "TRIM",
+   "tokens": 128,
+   "benchmark": "MME",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 1413.4,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 372.1
+  },
+  {
+   "method": "TRIM",
+   "tokens": 128,
+   "benchmark": "POPE",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 85.3,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 9.2
+  },
+  {
+   "method": "TRIM",
+   "tokens": 128,
+   "benchmark": "ScienceQA",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 68.6,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 0.3
+  },
+  {
+   "method": "TRIM",
+   "tokens": 128,
+   "benchmark": "TextVQA",
+   "papers": 5,
+   "distinct": 3,
+   "modal": 52.2,
+   "modal_share": 0.6,
+   "modal_first": "2506.10967",
+   "range": 1.5
+  },
+  {
+   "method": "TRIM",
+   "tokens": 128,
+   "benchmark": "VQAv2",
+   "papers": 5,
+   "distinct": 4,
+   "modal": 75.4,
+   "modal_share": 0.4,
+   "modal_first": "2506.10967",
+   "range": 1.1
+  }
+ ],
+ "baseline_mean_retention": {
+  "ToMe/192": {
+   "papers": 12,
+   "min": 88.5,
+   "max": 97.0,
+   "median": 88.6
+  },
+  "FastV/192": {
+   "papers": 22,
+   "min": 83.7,
+   "max": 96.3,
+   "median": 87.9
+  },
+  "PDrop/192": {
+   "papers": 18,
+   "min": 95.9,
+   "max": 102.0,
+   "median": 96.4
+  },
+  "SparseVLM/192": {
+   "papers": 23,
+   "min": 95.8,
+   "max": 100.7,
+   "median": 95.9
+  },
+  "ToMe/128": {
+   "papers": 15,
+   "min": 80.4,
+   "max": 95.2,
+   "median": 80.4
+  },
+  "FastV/128": {
+   "papers": 35,
+   "min": 80.4,
+   "max": 95.1,
+   "median": 81.7
+  },
+  "PDrop/128": {
+   "papers": 28,
+   "min": 85.1,
+   "max": 100.7,
+   "median": 94.7
+  },
+  "SparseVLM/128": {
+   "papers": 35,
+   "min": 92.9,
+   "max": 98.0,
+   "median": 93.3
+  },
+  "ToMe/64": {
+   "papers": 15,
+   "min": 69.7,
+   "max": 91.9,
+   "median": 70.1
+  },
+  "FastV/64": {
+   "papers": 36,
+   "min": 69.1,
+   "max": 90.2,
+   "median": 72.4
+  },
+  "SparseVLM/64": {
+   "papers": 35,
+   "min": 85.9,
+   "max": 98.1,
+   "median": 86.5
+  },
+  "PDrop/64": {
+   "papers": 28,
+   "min": 70.1,
+   "max": 96.3,
+   "median": 82.6
+  },
+  "VisionZip/192": {
+   "papers": 21,
+   "min": 96.9,
+   "max": 98.1,
+   "median": 97.7
+  },
+  "VisionZip/128": {
+   "papers": 31,
+   "min": 95.7,
+   "max": 96.8,
+   "median": 96.2
+  },
+  "VisionZip/64": {
+   "papers": 31,
+   "min": 92.3,
+   "max": 93.5,
+   "median": 92.7
+  },
+  "MustDrop/128": {
+   "papers": 5,
+   "min": 90.2,
+   "max": 94.6,
+   "median": 94.6
+  },
+  "VisPruner/64": {
+   "papers": 13,
+   "min": 87.5,
+   "max": 93.8,
+   "median": 93.3
+  },
+  "MustDrop/64": {
+   "papers": 5,
+   "min": 75.5,
+   "max": 88.1,
+   "median": 88.1
+  },
+  "DART/128": {
+   "papers": 10,
+   "min": 95.0,
+   "max": 96.9,
+   "median": 95.8
+  },
+  "DART/64": {
+   "papers": 10,
+   "min": 87.3,
+   "max": 93.7,
+   "median": 91.8
+  },
+  "HiRED/192": {
+   "papers": 5,
+   "min": 93.6,
+   "max": 95.9,
+   "median": 93.8
+  },
+  "PruMerge/192": {
+   "papers": 6,
+   "min": 90.0,
+   "max": 90.3,
+   "median": 90.2
+  },
+  "HiRED/128": {
+   "papers": 5,
+   "min": 91.6,
+   "max": 94.0,
+   "median": 91.8
+  },
+  "PruMerge/128": {
+   "papers": 9,
+   "min": 87.8,
+   "max": 95.4,
+   "median": 87.9
+  },
+  "PruMerge/64": {
+   "papers": 8,
+   "min": 86.5,
+   "max": 91.0,
+   "median": 86.5
+  },
+  "own/64": {
+   "papers": 24,
+   "min": 93.1,
+   "max": 99.6,
+   "median": 96.3
+  },
+  "DivPrune/128": {
+   "papers": 15,
+   "min": 95.6,
+   "max": 97.3,
+   "median": 96.7
+  },
+  "own/128": {
+   "papers": 23,
+   "min": 96.9,
+   "max": 100.3,
+   "median": 97.8
+  },
+  "TRIM/128": {
+   "papers": 5,
+   "min": 92.7,
+   "max": 96.0,
+   "median": 95.6
+  },
+  "TRIM/64": {
+   "papers": 5,
+   "min": 90.4,
+   "max": 93.4,
+   "median": 93.0
+  },
+  "DivPrune/64": {
+   "papers": 14,
+   "min": 93.3,
+   "max": 95.2,
+   "median": 94.3
+  },
+  "VisPruner/192": {
+   "papers": 6,
+   "min": 96.3,
+   "max": 98.3,
+   "median": 97.7
+  },
+  "own/192": {
+   "papers": 11,
+   "min": 97.8,
+   "max": 99.4,
+   "median": 98.7
+  },
+  "VisPruner/128": {
+   "papers": 12,
+   "min": 94.3,
+   "max": 97.2,
+   "median": 96.6
+  },
+  "DivPrune/192": {
+   "papers": 6,
+   "min": 96.8,
+   "max": 97.8,
+   "median": 97.1
+  },
+  "CDPruner/128": {
+   "papers": 5,
+   "min": 97.3,
+   "max": 97.8,
+   "median": 97.8
+  },
+  "CDPruner/64": {
+   "papers": 5,
+   "min": 95.7,
+   "max": 96.5,
+   "median": 96.1
+  }
+ },
+ "claimed_gain": [
+  {
+   "paper": "2505.22654",
+   "method": "VScan",
+   "tokens": 64,
+   "best_rival": "VisionZip",
+   "gain": 3.16
+  },
+  {
+   "paper": "2506.10967",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "DivPrune",
+   "gain": 2.02
+  },
+  {
+   "paper": "2506.22283",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "VisPruner",
+   "gain": 0.48
+  },
+  {
+   "paper": "2508.06084",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "SparseVLM",
+   "gain": 1.66
+  },
+  {
+   "paper": "2510.24214",
+   "method": "SCOPE",
+   "tokens": 64,
+   "best_rival": "VisionZip",
+   "gain": 2.9
+  },
+  {
+   "paper": "2512.01949",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "DivPrune",
+   "gain": 2.18
+  },
+  {
+   "paper": "2601.22674",
+   "method": "VisionTrim",
+   "tokens": 64,
+   "best_rival": "VScan",
+   "gain": 2.08
+  },
+  {
+   "paper": "2602.02951",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "VisionZip",
+   "gain": 1.9
+  },
+  {
+   "paper": "2602.18846",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "VisionZip",
+   "gain": 2.56
+  },
+  {
+   "paper": "2602.19870",
+   "method": "ApET",
+   "tokens": 64,
+   "best_rival": "VisionZip",
+   "gain": 1.46
+  },
+  {
+   "paper": "2602.23699",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "TwigVLM",
+   "gain": 1.65
+  },
+  {
+   "paper": "2603.01236",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "DivPrune",
+   "gain": 1.3
+  },
+  {
+   "paper": "2603.09480",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "DivPrune",
+   "gain": 0.62
+  },
+  {
+   "paper": "2604.11240",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "HoloV",
+   "gain": 2.44
+  },
+  {
+   "paper": "2604.23950",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "TwigVLM",
+   "gain": 1.03
+  },
+  {
+   "paper": "2606.01711",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "DivPrune",
+   "gain": 0.79
+  },
+  {
+   "paper": "2606.24156",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "VisPruner",
+   "gain": 0.39
+  },
+  {
+   "paper": "2607.02484",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "CDPruner",
+   "gain": 0.67
+  },
+  {
+   "paper": "2607.07033",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "CDPruner",
+   "gain": 0.1
+  },
+  {
+   "paper": "2607.10640",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "HoloV",
+   "gain": 0.98
+  },
+  {
+   "paper": "2608.23921",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "VisPruner",
+   "gain": 5.83
+  },
+  {
+   "paper": "2609.01004",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "ApET",
+   "gain": 1.28
+  },
+  {
+   "paper": "2609.03158",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "MMTok",
+   "gain": 0.61
+  },
+  {
+   "paper": "2610.36986",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "CDPruner",
+   "gain": 0.97
+  },
+  {
+   "paper": "2610.38303",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "DivPrune",
+   "gain": 0.48
+  },
+  {
+   "paper": "2611.20505",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "CDPruner",
+   "gain": 0.9
+  },
+  {
+   "paper": "2612.10826",
+   "method": "own",
+   "tokens": 64,
+   "best_rival": "VScan",
+   "gain": 1.7
+  },
+  {
+   "paper": "2505.22038",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "DivPrune",
+   "gain": 1.65
+  },
+  {
+   "paper": "2505.22654",
+   "method": "VScan",
+   "tokens": 128,
+   "best_rival": "SparseVLM",
+   "gain": 1.34
+  },
+  {
+   "paper": "2506.10967",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "DivPrune",
+   "gain": 1.1
+  },
+  {
+   "paper": "2506.22283",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "VisPruner",
+   "gain": 0.68
+  },
+  {
+   "paper": "2508.06084",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "SparseVLM",
+   "gain": 0.74
+  },
+  {
+   "paper": "2510.24214",
+   "method": "SCOPE",
+   "tokens": 128,
+   "best_rival": "VisionZip",
+   "gain": 1.38
+  },
+  {
+   "paper": "2512.01949",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "SparseVLM",
+   "gain": 1.27
+  },
+  {
+   "paper": "2601.22674",
+   "method": "VisionTrim",
+   "tokens": 128,
+   "best_rival": "VScan",
+   "gain": 0.97
+  },
+  {
+   "paper": "2602.02951",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "VisionZip",
+   "gain": 1.54
+  },
+  {
+   "paper": "2602.18846",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "VisionZip",
+   "gain": 1.85
+  },
+  {
+   "paper": "2602.19870",
+   "method": "ApET",
+   "tokens": 128,
+   "best_rival": "VisionZip",
+   "gain": 0.3
+  },
+  {
+   "paper": "2603.01236",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "VisPruner",
+   "gain": 0.91
+  },
+  {
+   "paper": "2603.09480",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "DivPrune",
+   "gain": 0.02
+  },
+  {
+   "paper": "2604.11240",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "HoloV",
+   "gain": 1.1
+  },
+  {
+   "paper": "2604.23950",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "TwigVLM",
+   "gain": -0.41
+  },
+  {
+   "paper": "2606.01711",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "SparseVLM",
+   "gain": -0.18
+  },
+  {
+   "paper": "2606.24156",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "VisPruner",
+   "gain": 0.29
+  },
+  {
+   "paper": "2607.02484",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "CDPruner",
+   "gain": 0.5
+  },
+  {
+   "paper": "2607.07033",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "CDPruner",
+   "gain": 0.84
+  },
+  {
+   "paper": "2607.10640",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "VisionZip",
+   "gain": 0.6
+  },
+  {
+   "paper": "2608.23921",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "VisPruner",
+   "gain": 3.85
+  },
+  {
+   "paper": "2609.01004",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "HoloV",
+   "gain": 0.54
+  },
+  {
+   "paper": "2609.03158",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "MMTok",
+   "gain": 0.96
+  },
+  {
+   "paper": "2610.36986",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "CDPruner",
+   "gain": 0.76
+  },
+  {
+   "paper": "2610.38303",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "DivPrune",
+   "gain": 0.82
+  },
+  {
+   "paper": "2611.20505",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "CDPruner",
+   "gain": 0.62
+  },
+  {
+   "paper": "2612.10826",
+   "method": "own",
+   "tokens": 128,
+   "best_rival": "VScan",
+   "gain": 0.91
+  },
+  {
+   "paper": "2505.22654",
+   "method": "VScan",
+   "tokens": 192,
+   "best_rival": "SparseVLM",
+   "gain": 0.86
+  },
+  {
+   "paper": "2506.22283",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "VisPruner",
+   "gain": 0.71
+  },
+  {
+   "paper": "2510.24214",
+   "method": "SCOPE",
+   "tokens": 192,
+   "best_rival": "VisionZip",
+   "gain": 0.86
+  },
+  {
+   "paper": "2512.01949",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "SparseVLM",
+   "gain": 1.7
+  },
+  {
+   "paper": "2601.22674",
+   "method": "VisionTrim",
+   "tokens": 192,
+   "best_rival": "VScan",
+   "gain": 0.97
+  },
+  {
+   "paper": "2602.02951",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "VisionZip",
+   "gain": 0.96
+  },
+  {
+   "paper": "2602.18846",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "VisionZip",
+   "gain": 1.31
+  },
+  {
+   "paper": "2602.19870",
+   "method": "ApET",
+   "tokens": 192,
+   "best_rival": "VisionZip",
+   "gain": -0.36
+  },
+  {
+   "paper": "2603.09480",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "DART",
+   "gain": 0.29
+  },
+  {
+   "paper": "2604.11240",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "HoloV",
+   "gain": 0.46
+  },
+  {
+   "paper": "2606.01711",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "SparseVLM",
+   "gain": -0.26
+  },
+  {
+   "paper": "2606.24156",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "VisPruner",
+   "gain": 0.3
+  },
+  {
+   "paper": "2607.10640",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "VisionZip",
+   "gain": 0.66
+  },
+  {
+   "paper": "2610.38303",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "VisPruner",
+   "gain": 0.54
+  },
+  {
+   "paper": "2612.10826",
+   "method": "own",
+   "tokens": 192,
+   "best_rival": "VScan",
+   "gain": 0.66
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+cache/
+*.aux
+*.log
+paper/figures/src/*.pdf
